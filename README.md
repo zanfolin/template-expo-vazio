@@ -1,15 +1,26 @@
-# template-expo-vazio
-Este é um template apenas iniciado o projeto em Expo
+# Projeto básico com Expo
 
-# Comando para criação do projeto
-```bash npx create-expo-app .```
+Exemplo em JavaScript com Expo SDK 58 e React Native 0.88.2. A tela inicial fica em `App.js`.
 
-Aceite as instalações que o comando vai propor
+## Como rodar
 
-# Comando para se conectar a conta do Expo
-```bash npx expo login``` ou ```bash expo login```
+Use o Node.js 24 LTS a partir da versão 24.3 e o npm. No terminal, execute os comandos abaixo para baixar o projeto e instalar as versões registradas no arquivo de dependências.
 
-# Comando para rodar o projeto
-```bash npx expo start --tunnel```
+```bash
+git clone https://github.com/zanfolin/template-expo-vazio.git meu-app
+cd meu-app
+npm ci
+npm start
+```
 
-Abra o seu aplicativo Expo no celular e escaneie o QR Code que aparecerá no terminal ou caso tenha se conectado ao Expo no projeto, vai aparecer uma opção para abrir o projeto no celular.
+Se você já baixou o projeto, abra o terminal na pasta que contém o arquivo `package.json` e comece pelo comando `npm ci`.
+
+Para testar no celular, conecte o computador e o aparelho à mesma rede Wi-Fi. Use uma versão do Expo Go compatível com o SDK 58. No Android, leia o QR Code pelo Expo Go. No iPhone, use a câmera.
+
+Se a rede da escola bloquear a conexão entre dispositivos, encerre o servidor com Ctrl+C e tente `npx expo start --tunnel`. Esse modo precisa de internet e pode pedir a instalação do ngrok.
+
+Para abrir no navegador, execute `npm run web`.
+
+## Primeiro exercício
+
+Abra `App.js`, substitua a mensagem dentro de `<Text>` pelo seu nome e salve. Confira a mudança na tela. Depois, altere a cor de fundo em `backgroundColor`.
